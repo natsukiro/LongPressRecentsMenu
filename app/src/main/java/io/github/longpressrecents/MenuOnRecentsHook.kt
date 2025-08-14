@@ -66,47 +66,6 @@ class MenuOnRecentsHook : IXposedHookLoadPackage {
     ) {
         val state = RecentsLongPressState()
 
-        // Try interceptKeyBeforeQueueing(KeyEvent, int)
-        try {
-            XposedHelpers.findAndHookMethod(
-                policyClass,
-                "interceptKeyBeforeQueueing",
-                KeyEvent::class.java,
-                Integer.TYPE,
-                object : XC_MethodHook() {
-                    override fun beforeHookedMethod(param: MethodHookParam) {
-                        val event = param.args[0] as? KeyEvent ?: return
-                        if (event.keyCode != KeyEvent.KEYCODE_APP_SWITCH) return
-                        XposedBridge.log("[LongPressRecentsMenu] interceptKeyBeforeQueueing action=${event.action}")
-                        when (event.action) {
-                            KeyEvent.ACTION_DOWN -> {
-                                if (!state.isDown) {
-                                    state.isDown = true
-                                    state.hasTriggered = false
-                                    state.suppressUntilUp = false
-                                    state.scheduleTrigger()
-                                }
-                                if (state.suppressUntilUp) {
-                                    // consume by returning non-zero? We'll also consume in dispatching
-                                }
-                            }
-                            KeyEvent.ACTION_UP -> {
-                                state.cancelTrigger()
-                                val wasTriggered = state.hasTriggered
-                                state.reset()
-                                if (wasTriggered) {
-                                    // consume in dispatching hook
-                                }
-                            }
-                        }
-                    }
-                }
-            )
-            XposedBridge.log("[LongPressRecentsMenu] Hooked interceptKeyBeforeQueueing on ${policyClass.name}")
-        } catch (t: Throwable) {
-            XposedBridge.log("[LongPressRecentsMenu] Could not hook interceptKeyBeforeQueueing: ${t.message}")
-        }
-
         // interceptKeyBeforeDispatching(WindowState, KeyEvent, int)
         try {
             val wmpWindowState = XposedHelpers.findClass(
@@ -254,7 +213,7 @@ class MenuOnRecentsHook : IXposedHookLoadPackage {
                 }
             }
             pending = task
-            handler.postDelayed(task, 200L)
+            handler.postDelayed(task, 500L)
         }
 
         fun cancelTrigger() {
@@ -309,6 +268,7 @@ private object KeyInjector {
                 Integer.TYPE
             )
             injectMethod.invoke(im, down, 0)
+            SystemClock.sleep(10)
             injectMethod.invoke(im, up, 0)
         } catch (t: Throwable) {
             XposedBridge.log("[LongPressRecentsMenu] injectMenuKey failed: ${t.message}")
