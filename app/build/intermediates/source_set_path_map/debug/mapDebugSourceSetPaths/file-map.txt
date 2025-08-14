@@ -1,0 +1,7 @@
+io.github.longpressrecents.app-pngs-0 /project/app/build/generated/res/pngs/debug
+io.github.longpressrecents.app-resValues-1 /project/app/build/generated/res/resValues/debug
+io.github.longpressrecents.app-packageDebugResources-2 /project/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+io.github.longpressrecents.app-packageDebugResources-3 /project/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+io.github.longpressrecents.app-debug-4 /project/app/build/intermediates/merged_res/debug/mergeDebugResources
+io.github.longpressrecents.app-debug-5 /project/app/src/debug/res
+io.github.longpressrecents.app-main-6 /project/app/src/main/res

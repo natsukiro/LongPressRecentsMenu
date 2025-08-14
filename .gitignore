@@ -1,0 +1,15 @@
+# Fichiers de build
+/build
+.gradle
+*.apk
+*.aab
+
+# Fichiers de configuration locaux
+local.properties
+
+# Fichiers Android Studio
+.idea/
+*.iml
+.gradletasknamecache
+captures/
+.cxx/

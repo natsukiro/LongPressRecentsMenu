@@ -1,0 +1,52 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /project/app/src/main/AndroidManifest.xml:1:2-18:13
+INJECTED from /project/app/src/main/AndroidManifest.xml:1:2-18:13
+INJECTED from /project/app/src/main/AndroidManifest.xml:1:2-18:13
+INJECTED from /project/app/src/main/AndroidManifest.xml:1:2-18:13
+	package
+		ADDED from /project/app/src/main/AndroidManifest.xml:2:6-42
+		INJECTED from /project/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /project/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /project/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /project/app/src/main/AndroidManifest.xml:1:12-70
+application
+ADDED from /project/app/src/main/AndroidManifest.xml:4:6-17:20
+INJECTED from /project/app/src/main/AndroidManifest.xml:4:6-17:20
+	android:extractNativeLibs
+		INJECTED from /project/app/src/main/AndroidManifest.xml
+	android:supportsRtl
+		ADDED from /project/app/src/main/AndroidManifest.xml:7:10-36
+	android:label
+		ADDED from /project/app/src/main/AndroidManifest.xml:6:10-42
+	android:allowBackup
+		ADDED from /project/app/src/main/AndroidManifest.xml:5:10-37
+meta-data#xposedmodule
+ADDED from /project/app/src/main/AndroidManifest.xml:8:10-10:37
+	android:value
+		ADDED from /project/app/src/main/AndroidManifest.xml:10:14-34
+	android:name
+		ADDED from /project/app/src/main/AndroidManifest.xml:9:14-41
+meta-data#xposeddescription
+ADDED from /project/app/src/main/AndroidManifest.xml:11:10-13:56
+	android:value
+		ADDED from /project/app/src/main/AndroidManifest.xml:13:14-53
+	android:name
+		ADDED from /project/app/src/main/AndroidManifest.xml:12:14-46
+meta-data#xposedminversion
+ADDED from /project/app/src/main/AndroidManifest.xml:14:10-16:35
+	android:value
+		ADDED from /project/app/src/main/AndroidManifest.xml:16:14-32
+	android:name
+		ADDED from /project/app/src/main/AndroidManifest.xml:15:14-45
+uses-sdk
+INJECTED from /project/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /project/app/src/main/AndroidManifest.xml
+INJECTED from /project/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /project/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /project/app/src/main/AndroidManifest.xml

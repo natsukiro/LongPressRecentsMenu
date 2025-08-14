@@ -1,0 +1,2 @@
+io.github.longpressrecents:string/app_name = 0x7f010001
+io.github.longpressrecents:string/app_description = 0x7f010000

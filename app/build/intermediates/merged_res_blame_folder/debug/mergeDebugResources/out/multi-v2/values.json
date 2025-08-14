@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "io.github.longpressrecents.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "/project/app/src/main/res/values/strings.xml",
+                    "from": {
+                        "startLines": "2,1",
+                        "startColumns": "5,5",
+                        "startOffsets": "84,19",
+                        "endColumns": "106,63",
+                        "endOffsets": "185,77"
+                    },
+                    "to": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,161",
+                        "endColumns": "105,62",
+                        "endOffsets": "156,219"
+                    }
+                }
+            ]
+        }
+    ]
+}
